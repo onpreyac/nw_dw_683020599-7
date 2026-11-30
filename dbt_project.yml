@@ -17,6 +17,7 @@ models:
     staging:
       +schema: staging          # ชั้นพักข้อมูล: เปลี่ยนชื่อคอลัมน์ แปลงชนิดข้อมูล
       +materialized: view
+      +post-hook: "{{ log_model_row_count() }}"
     warehouse:
       +schema: warehouse        # ชั้นคลังข้อมูล: Star Schema
       +materialized: table
