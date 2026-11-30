@@ -5,5 +5,21 @@ sources:
     description: ข้อมูล Northwind ที่โหลดจาก CSV
     schema: raw
     tables:
-    - name: suppliers
-      description: ผู้จำหน่ายสินค้า
+      - name: suppliers
+        description: ผู้จำหน่ายสินค้า
+      - name: customer
+        description: "ลูกค้า (30 แถว ในจำนวนนี้มีแถวซ้ำ 1 แถว)"
+      - name: employees
+        description: พนักงาน
+      - name: shippers
+        description: บริษัทขนส่ง
+      - name: products
+        description: สินค้า
+      - name: orders
+        description: ใบสั่งซื้อของระบบปัจจุบัน
+      - name: order_details
+        description: รายละเอียดใบสั่งซื้อของระบบปัจจุบัน
+      - name: legacy_orders
+        description: ใบสั่งซื้อของระบบเดิม
+      - name: legacy_order_details
+        description: รายละเอียดใบสั่งซื้อของระบบเดิม
