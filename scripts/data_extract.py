@@ -3,7 +3,7 @@ E + L ของ ELT: อ่านไฟล์ CSV ของ Northwind จาก 
 
 python scripts/load_raw.py
 
-ผลลัพธ์: ไฟล์ northwind.duckdb ที่มี schema ชื่อ raw และตาราง 9 ตาราง (จากระบบขายปัจจุบัน 7 และระบบขายเดิม 2)
+ผลลัพธ์: ไฟล์ northwind_dw.duckdb ที่มี schema ชื่อ raw และตาราง 9 ตาราง (จากระบบขายปัจจุบัน 7 และระบบขายเดิม 2)
 รันซ้ำได้กี่ครั้งก็ได้ (CREATE OR REPLACE) ผลลัพธ์เหมือนเดิมทุกครั้ง
 """
 import sys
@@ -16,7 +16,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "raw_data"
-DB_PATH = ROOT / "northwind.duckdb"
+DB_PATH = ROOT / "northwind_dw.duckdb"
 #my_dict = {'name':'Orn',
 #'Secondname': 'A.'
 #}
