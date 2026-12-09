@@ -10,7 +10,7 @@ sources:
       - name: customer
         description: "ลูกค้า (30 แถว ในจำนวนนี้มีแถวซ้ำ 1 แถว)"
       - name: employees
-        description: พนักงาน
+        description: "พนักงาน (9 แถว)"
       - name: shippers
         description: บริษัทขนส่ง
       - name: products

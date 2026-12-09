@@ -1,0 +1,39 @@
+version: 2
+
+models:
+  - name: stg_customers
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]
+  - name: stg_employees
+    columns:
+      - name: employee_id
+        tests: [unique, not_null]
+  - name: stg_suppliers
+    columns:
+      - name: supplier_id
+        tests: [unique, not_null]
+  - name: stg_shippers
+    columns:
+      - name: shipper_id
+        tests: [unique, not_null]
+  - name: stg_products
+    columns:
+      - name: product_id
+        tests: [unique, not_null]
+  - name: stg_orders
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+  - name: stg_order_details
+    columns:
+      - name: order_detail_id
+        tests: [unique, not_null]
+  - name: stg_legacy_orders
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+  - name: stg_legacy_order_details
+    columns:
+      - name: order_detail_id
+        tests: [unique, not_null]
