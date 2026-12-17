@@ -6,7 +6,7 @@ import streamlit as st
 
 st.set_page_config(page_title="Northwind", layout="wide")
 
-st.title("Hello World This is my first Streamlit app :Blue[อรปรีญา เฉิดไธสง] ID 683020599-7")
+st.title("Hello World This is my first Streamlit app :blue[อรปรีญา เฉิดไธสง] ID 683020599-7")
 st.header("คลังข้อมูล Northwind")
 
 DB_PATH = Path(__file__).resolve().parent / "northwind_dw.duckdb"
@@ -76,6 +76,6 @@ st.dataframe(
     display_tables,
     height=(len(display_tables) + 2) * 40 + 140,
     row_height=40,
-    use_container_width=True,
+    width="stretch",
     hide_index=True,
 )
